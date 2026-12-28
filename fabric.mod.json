@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "darger",
+  "version": "1.0.0",
+  "name": "Darger",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.darger.DargerMod"],
+    "client": ["com.darger.client.DargerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
